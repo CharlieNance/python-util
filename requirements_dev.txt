@@ -1,0 +1,6 @@
+# Development tools
+pytest
+black
+flake8
+mypy
+pre-commit
